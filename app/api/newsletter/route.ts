@@ -1,5 +1,6 @@
-import { type NextRequest, NextResponse } from "next/server"
+import { type NextRequest, NextResponse, after } from "next/server"
 import { checkBotId } from "botid/server"
+import { requestWelcome } from "@/lib/welcome"
 import { initializeApp, getApps, cert } from "firebase-admin/app"
 import { getFirestore, FieldValue } from "firebase-admin/firestore"
 import crypto from "crypto"
@@ -152,6 +153,8 @@ export async function POST(request: NextRequest) {
 
     const totalServices = mailchimpEnabled ? 2 : 1
     if (errors.length < totalServices) {
+      // The welcome email (SP-7), sent by 434media.com after this response. Only once the sign-up is stored.
+      after(() => requestWelcome(email))
       // Partial failures are logged above; the caller learns nothing about the backends.
       return NextResponse.json({ message: "Newsletter subscription successful" }, { status: 200 })
     } else {
