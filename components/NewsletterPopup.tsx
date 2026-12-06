@@ -65,11 +65,11 @@ export default function NewsletterPopup({ showModal, onClose }: NewsletterPopupP
         // Reset form
         formRef.current?.reset()
 
-        // Reset success state and close modal after 3 seconds
+        // Reset success state and close modal after 5 seconds, long enough to read the confirm step
         setTimeout(() => {
           setIsSuccess(false)
           onClose()
-        }, 3000)
+        }, 5000)
 
       } else {
         throw new Error(responseData.error || "Failed to subscribe to newsletter")
@@ -263,9 +263,9 @@ export default function NewsletterPopup({ showModal, onClose }: NewsletterPopupP
                             <CheckIcon className="h-8 w-8 text-emerald-400" />
                           </motion.div>
                         </div>
-                        <h3 className="text-xl lg:text-2xl font-bold text-emerald-400 mb-3">Welcome to AMPD!</h3>
+                        <h3 className="text-xl lg:text-2xl font-bold text-emerald-400 mb-3">Almost there!</h3>
                         <p className="text-gray-300 text-base leading-relaxed">
-                          You&apos;re now part of our creative community. Check your email for confirmation.
+                          One more step: check your email and click the link to confirm your subscription.
                         </p>
                       </div>
                     </motion.div>
