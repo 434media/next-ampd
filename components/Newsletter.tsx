@@ -86,7 +86,7 @@ export function Newsletter() {
             animate={{ opacity: 1, scale: 1 }}
             className="bg-emerald-500/10 text-emerald-300 px-4 py-3 rounded-lg border border-emerald-500/20"
           >
-            Thanks for subscribing! Check your email to confirm.
+            Almost there! Check your email and click the link to confirm your subscription.
           </motion.div>
         )}
       </AnimatePresence>
