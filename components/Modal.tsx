@@ -64,7 +64,7 @@ export function Modal({ isOpen, onClose, videoSrc }: ModalProps) {
               transition={{ duration: 0.3 }}
               className="inline-block w-full max-w-4xl transform overflow-hidden rounded-lg bg-gray-900 text-left align-bottom shadow-xl transition-all sm:my-8 sm:align-middle"
             >
-              <div className="absolute right-0 top-0 pr-4 pt-4 sm:block">
+              <div className="absolute right-0 top-0 z-10 pr-4 pt-4 sm:block">
                 <button
                   ref={closeButtonRef}
                   type="button"
