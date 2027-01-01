@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.ampdproject.com"),
   title: "The AMPD Project | Empowering Creativity in Media and Arts",
   description:
-    "The Art, Music, Photography/Film, and Design (AMPD) Project is a veteran-founded 501(c)(3) non-profit organization dedicated to empowering students and veterans through their passion for media and entertainment production.",
-  keywords: ["AMPD", "art", "music", "photography", "film", "design", "veterans", "education", "non-profit"],
+    "The Art, Music, Photography/Film, and Design (AMPD) Project is a veteran-founded organization dedicated to empowering students and veterans through their passion for media and entertainment production.",
+  keywords: ["AMPD", "art", "music", "photography", "film", "design", "veterans", "education"],
   authors: [{ name: "AMPD Project" }],
   openGraph: {
     title: "The AMPD Project | Empowering Creativity in Media and Arts",
     description:
-      "The Art, Music, Photography/Film, and Design (AMPD) Project is a veteran-founded 501(c)(3) non-profit organization dedicated to empowering students and veterans through their passion for media and entertainment production.",
+      "The Art, Music, Photography/Film, and Design (AMPD) Project is a veteran-founded organization dedicated to empowering students and veterans through their passion for media and entertainment production.",
     url: "https://www.ampdproject.com",
     siteName: "The AMPD Project",
     images: [
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "The AMPD Project | Empowering Creativity in Media and Arts",
     description:
-      "The Art, Music, Photography/Film, and Design (AMPD) Project is a veteran-founded 501(c)(3) non-profit organization dedicated to empowering students and veterans through their passion for media and entertainment production.",
+      "The Art, Music, Photography/Film, and Design (AMPD) Project is a veteran-founded organization dedicated to empowering students and veterans through their passion for media and entertainment production.",
     images: ["https://www.ampdproject.com/opengraph-image.png"],
   },
   robots: {

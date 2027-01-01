@@ -14,8 +14,7 @@ export function Footer() {
             <div className="text-sm text-gray-400 space-y-2">
               <p>&copy; {new Date().getFullYear()} 434 MEDIA. All rights reserved.</p>
               <p className="md:max-w-md">
-                AMPD Project is a veteran-founded 501(c)(3) non-profit organization dedicated to empowering creativity
-                in media and arts.
+                AMPD Project is a veteran-founded organization dedicated to empowering creativity in media and arts.
               </p>
             </div>
           </div>
