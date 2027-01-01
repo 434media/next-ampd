@@ -4,7 +4,6 @@ import { useState, useEffect } from "react"
 import { Navbar } from "../components/Navbar"
 import Hero from "../components/Hero"
 import { About } from "../components/About"
-import { Donate } from "../components/Donate"
 import { Footer } from "../components/Footer"
 import { ParallaxContainer } from "../components/ParallaxContainer"
 import { ScrollLock } from "../components/ScrollLock"
@@ -48,12 +47,6 @@ export default function Home() {
         <ParallaxSection>
           <ParallaxContainer direction="up" speed={0.1} rotateOnScroll>
             <About />
-          </ParallaxContainer>
-        </ParallaxSection>
-
-        <ParallaxSection>
-          <ParallaxContainer direction="up" speed={0.1} rotateOnScroll delay={0.2}>
-            <Donate />
           </ParallaxContainer>
         </ParallaxSection>
       </main>
