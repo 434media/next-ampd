@@ -51,9 +51,9 @@ export const About = () => {
               transition={{ duration: 0.5, delay: 0.3 }}
             >
               <p className="text-lg md:text-xl text-gray-200 leading-relaxed mb-8">
-                The Art, Music, Photography/Film, and Design (AMPD) Project is a veteran-founded 501(c)(3) non-profit
-                organization. We are dedicated to empowering students and veterans through their passion for media and
-                entertainment production.
+                The Art, Music, Photography/Film, and Design (AMPD) Project is a veteran-founded organization. We are
+                dedicated to empowering students and veterans through their passion for media and entertainment
+                production.
               </p>
               <p className="text-lg md:text-xl text-gray-200 leading-relaxed mb-6">
                 Our focus is on leveraging these creative fields as catalysts for:

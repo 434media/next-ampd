@@ -1,6 +1,5 @@
 "use client"
 import { Newsletter } from "./Newsletter"
-import { MarqueeText } from "./MarqueeText"
 import { FooterLogo } from "./FooterLogo"
 
 export function Footer() {
@@ -14,8 +13,7 @@ export function Footer() {
             <div className="text-sm text-gray-400 space-y-2">
               <p>&copy; {new Date().getFullYear()} 434 MEDIA. All rights reserved.</p>
               <p className="md:max-w-md">
-                AMPD Project is a veteran-founded 501(c)(3) non-profit organization dedicated to empowering creativity
-                in media and arts.
+                AMPD Project is a veteran-founded organization dedicated to empowering creativity in media and arts.
               </p>
             </div>
           </div>
@@ -25,15 +23,6 @@ export function Footer() {
             <Newsletter />
           </div>
         </div>
-      </div>
-
-      {/* Marquee Text */}
-      <div className="w-full overflow-hidden py-4 border-t border-emerald-500/10">
-        <MarqueeText
-          text="JOIN OUR NEWSLETTER • STAY UPDATED • SUPPORT OUR MISSION • EMPOWER CREATIVITY •"
-          className="text-lg font-bold"
-          speed={15}
-        />
       </div>
     </footer>
   )

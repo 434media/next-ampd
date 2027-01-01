@@ -1,6 +1,6 @@
 # The AMPD Project
 
-This is the official website for The AMPD Project, a veteran-founded 501(c)(3) non-profit organization dedicated to empowering students and veterans through their passion for media and entertainment production. The website is built with Next.js and showcases the organization's mission, allows users to donate, and subscribe to a newsletter.
+This is the official website for The AMPD Project, a veteran-founded organization dedicated to empowering students and veterans through their passion for media and entertainment production. The website is built with Next.js and showcases the organization's mission and lets visitors subscribe to a newsletter.
 
 ## Built With
 
