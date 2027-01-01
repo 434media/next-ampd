@@ -1,6 +1,5 @@
 "use client"
 import { Newsletter } from "./Newsletter"
-import { MarqueeText } from "./MarqueeText"
 import { FooterLogo } from "./FooterLogo"
 
 export function Footer() {
@@ -24,15 +23,6 @@ export function Footer() {
             <Newsletter />
           </div>
         </div>
-      </div>
-
-      {/* Marquee Text */}
-      <div className="w-full overflow-hidden py-4 border-t border-emerald-500/10">
-        <MarqueeText
-          text="JOIN OUR NEWSLETTER • STAY UPDATED • SUPPORT OUR MISSION • EMPOWER CREATIVITY •"
-          className="text-lg font-bold"
-          speed={15}
-        />
       </div>
     </footer>
   )
